@@ -347,6 +347,26 @@ export const PAGE_METADATA: Record<string, PageMetadata> = {
         description: "Book reliable outstation cabs across India with Fiesta Smart Mobility. Verified drivers, transparent pricing, 24/7 support, and sedans, SUVs, Innova Crystas.",
         keywords: "Outstation Cab Booking, Outstation Cabs India, Intercity Taxi Service, Innova Crysta Outstation Cab, Fiesta Outstation Cabs"
     },
+    "/blog/monthly-cab-rental": {
+        title: "Monthly Cab Rental: A Complete Guide for India | Fiesta",
+        description: "Monthly cab rental lets you hire a car and driver for a full month at a fixed rate across India. Explore pricing, vehicles, safety, and booking with Fiesta Smart Mobility.",
+        keywords: "Monthly Cab Rental, Monthly Car Rental India, Monthly Taxi Service, Cab Rental with Driver, Fiesta Monthly Cab Rental"
+    },
+    "/blog/corporate-airport-transfer": {
+        title: "Corporate Airport Transfer Services: Guide for Businesses | Fiesta",
+        description: "Corporate airport transfer services with professional chauffeurs, real-time flight tracking, premium fleet, and centralised billing across India by Fiesta Smart Mobility.",
+        keywords: "Corporate Airport Transfer, Corporate Airport Transfer Services, Business Airport Pickup, Chauffeur Driven Airport Transfer, Fiesta Airport Cabs"
+    },
+    "/blog/airport-shuttle-service-hyderabad": {
+        title: "Airport Shuttle Service Hyderabad: RGIA Transfers Guide | Fiesta",
+        description: "Complete guide to airport shuttle service in Hyderabad for RGIA transfers—TGSRTC Pushpak buses, 24/7 airport taxis, Uber/Mega Cabs, fares, and corporate shuttles by Fiesta.",
+        keywords: "Airport Shuttle Service Hyderabad, RGIA Airport Shuttle, Pushpak Airport Liner, Hyderabad Airport Taxi, Fiesta Airport Transfers Hyderabad"
+    },
+    "/blog/corporate-car-rental": {
+        title: "Corporate Car Rental: The Complete Guide for Businesses | Fiesta",
+        description: "Corporate car rental gives businesses a reliable, cost-effective way to manage executive travel, airport transfers, employee transport, and events across India.",
+        keywords: "Corporate Car Rental, Business Car Rental India, Executive Chauffeur Service, Corporate Fleet Rental, Fiesta Corporate Car Rental"
+    },
     "/airport-transportation-in-pune": {
         title: "Pune Airport Transport Service | Airport Taxi in Pune",
         description: "Dependable Pune airport transport service. On-time pickup, transparent pricing, and clean cars for Pune airport drops and pickups.",
