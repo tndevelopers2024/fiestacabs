@@ -2,7 +2,7 @@ import { getMetadata } from "@/src/data/metadata";
 import Image from "next/image";
 import Link from "next/link";
 
-import { blogPosts } from "../../data/blogPosts";
+import { getSortedBlogPosts } from "../../data/blogPosts";
 import PageHero from "../../components/common/PageHero";
 export const metadata = getMetadata("/blog");
 
@@ -15,7 +15,7 @@ type CardPost = {
 };
 
 export default function BlogPage() {
-  const posts: CardPost[] = blogPosts.map((post) => ({
+  const posts: CardPost[] = getSortedBlogPosts().map((post) => ({
     title: post.title,
     excerpt: post.excerpt,
     image: post.hideFeaturedImage ? (post.bannerImage || post.image) : post.image,

@@ -21,8 +21,8 @@ export const PAGE_METADATA: Record<string, PageMetadata> = {
         keywords: "Blog"
     },
     "/blog/ets": {
-        title: "Why Employee Transportation Services Matter | Blog",
-        description: "As cities grow more congested, structured employee transportation services are critical. Learn how Fiesta's ETS solutions benefit businesses and their workforce.",
+        title: "What Is Employee Transport Service (ETS)? | Fiesta",
+        description: "A clear guide to Employee Transport Services (ETS), how they work and why businesses use them, from Fiesta Smart Mobility.",
         keywords: "Employee Transportation Services"
     },
     "/car-rent-for-marriage-in-delhi": {
@@ -243,33 +243,33 @@ export const PAGE_METADATA: Record<string, PageMetadata> = {
 
     // New Pages
     "/blog/enhancing-the-mobility-of-people-strategies-for-effective-integration": {
-        title: "Enhancing Mobility of People | Fiesta Smart Blog",
-        description: "Explore why mobility of people varies across social classes in India and discover effective strategies for achieving inclusive, integrated transportation systems.",
+        title: "Enhancing the Mobility of People: Strategies | Fiesta",
+        description: "Strategies for enhancing the mobility of people and building effective, integrated transport, from the Fiesta Smart Mobility team.",
         keywords: "Enhancing the Mobility of People"
     },
     "/blog/top-shuttle-service-solutions-for-your-daily-commute-needs": {
-        title: "Top Shuttle Service Solutions for Daily Commuters",
-        description: "Discover the best shuttle service solutions for your daily commute. Learn how reliable, comfortable, and efficient services can transform your office travel routine.",
+        title: "Top Shuttle Service Solutions for Commuting | Fiesta",
+        description: "Explore top shuttle service solutions for a safe, punctual daily commute, with guidance from the Fiesta Smart Mobility team.",
         keywords: "Top Shuttle Service Solutions"
     },
     "/blog/understanding-nodal-point-transport-key-insights-and-applications": {
-        title: "Understanding Nodal Point Transport | Fiesta Blog",
-        description: "Learn what nodal point transport means, how it makes transit systems more efficient, and why it plays a critical role in modern urban mobility planning in India.",
+        title: "What Is Nodal Point Transport? Key Insights | Fiesta",
+        description: "Understand nodal point transport, how it works and where it applies in corporate employee commuting, from Fiesta Smart Mobility.",
         keywords: "Nodal Point Transport"
     },
     "/blog/best-car-rental-in-chennai-with-driver-affordable-reliable-service": {
-        title: "Best Car Rental in Chennai with Driver | Fiesta Blog",
-        description: "Looking for affordable car rental in Chennai with a driver? Explore how Fiesta makes city travel seamless, reliable, and comfortable across all Chennai routes.",
+        title: "Best Car Rental in Chennai with Driver | Fiesta",
+        description: "A guide to affordable, reliable car rental with a driver in Chennai, with tips on choosing the right service, from Fiesta Smart Mobility.",
         keywords: "Car Rental in Chennai"
     },
     "/blog/top-corporate-employee-transportation-for-enhanced-efficiency": {
-        title: "Corporate Employee Transportation for Efficiency",
-        description: "Discover how strong corporate employee transportation systems reduce commute stress, boost workplace productivity, and support employee wellbeing every day.",
+        title: "Corporate Employee Transportation Guide | Fiesta",
+        description: "How corporate employee transportation improves efficiency, safety and staff satisfaction, from Fiesta Smart Mobility.",
         keywords: "Corporate Employee Transportation"
     },
     "/blog/essential-guide-to-wedding-car-rental-for-your-special-day": {
-        title: "Essential Guide to Wedding Car Rental | Fiesta Blog",
-        description: "Planning your wedding transport? This essential guide covers everything about wedding car rental — from choosing the right vehicle to ensuring a smooth, elegant day.",
+        title: "Wedding Car Rental: The Essential Guide | Fiesta",
+        description: "Your essential guide to wedding car rental, from choosing the car to booking tips, from Fiesta Smart Mobility.",
         keywords: "Wedding Car Rental"
     },
     "/corporate-car-rental-in-bangalore": {
@@ -303,68 +303,98 @@ export const PAGE_METADATA: Record<string, PageMetadata> = {
         keywords: "Car Rental in Chennai"
     },
     "/blog/office-pickup-and-drop-service-in-delhi": {
-        title: "Office Pickup and Drop Service in Delhi | Fiesta Smart Mobility",
-        description: "Reliable office pickup and drop service in Delhi NCR. Fixed routes, verified drivers, no surge pricing. For corporate employees and working professionals. Book today.",
+        title: "Office Pickup & Drop Service in Delhi | Fiesta",
+        description: "Reliable office pickup and drop service in Delhi from Fiesta Smart Mobility. Safe, punctual daily commutes for employees and teams.",
         keywords: "Office Pickup and Drop Service in Delhi"
     },
     "/blog/office-pickup-and-drop-service-in-gurgaon": {
-        title: "Office Pickup and Drop Service in Gurgaon | Fiesta Smart Mobility",
-        description: "Structured office pickup and drop service in Gurgaon for corporate clients and working professionals. Fixed routes, verified drivers, no surge pricing. Monthly plans available.",
+        title: "Office Pickup & Drop Service in Gurgaon | Fiesta",
+        description: "Reliable office pickup and drop service in Gurgaon from Fiesta Smart Mobility. Safe, punctual daily commutes for employees and teams.",
         keywords: "Office Pickup and Drop Service in Gurgaon"
     },
     "/blog/daily-office-pickup-and-drop-service-in-bangalore": {
-        title: "Daily Office Pickup and Drop Service in Bangalore | Fiesta Smart Mobility",
-        description: "Reliable daily office pickup and drop service in Bangalore for corporate clients and working professionals. Fixed routes, verified drivers, transparent pricing. Monthly plans available.",
+        title: "Office Pickup & Drop Service in Bangalore | Fiesta",
+        description: "Reliable daily office pickup and drop service in Bangalore from Fiesta Smart Mobility. Safe, punctual commutes for employees and teams.",
         keywords: "Daily Office Pickup and Drop Service in Bangalore"
     },
     "/blog/office-pickup-and-drop-service-in-mumbai": {
-        title: "Daily Office Pickup and Drop Service in Mumbai | Fiesta Smart Mobility",
-        description: "Reliable daily office pickup and drop service in Mumbai for corporate clients and working professionals. Fixed routes, verified drivers, transparent pricing. Monthly plans available.",
+        title: "Office Pickup & Drop Service in Mumbai | Fiesta",
+        description: "Reliable office pickup and drop service in Mumbai from Fiesta Smart Mobility. Safe, punctual daily commutes for employees and teams.",
         keywords: "Office Pickup and Drop Service in Mumbai"
     },
     "/blog/office-pickup-and-drop-service-in-chennai": {
-        title: "Office Pickup and Drop Service in Chennai | Fiesta Smart Mobility",
-        description: "Reliable office pickup and drop service in Chennai for corporate clients and working professionals. Fixed routes, verified drivers, transparent pricing. Monthly plans available.",
+        title: "Office Pickup & Drop Service in Chennai | Fiesta",
+        description: "Reliable office pickup and drop service in Chennai from Fiesta Smart Mobility. Safe, punctual daily commutes for employees and teams.",
         keywords: "Office Pickup and Drop Service in Chennai"
     },
+    "/blog/office-pickup-and-drop-service-in-hyderabad": {
+        title: "Office Pickup & Drop Service in Hyderabad | Fiesta",
+        description: "Reliable office pickup and drop service in Hyderabad from Fiesta Smart Mobility. Safe, punctual daily commutes for employees and teams.",
+        keywords: "Office Pickup and Drop Service in Hyderabad"
+    },
     "/blog/office-pickup-and-drop-service-in-kolkata": {
-        title: "Office Pickup and Drop Service in Kolkata | Fiesta Smart Mobility",
-        description: "Structured office pickup and drop service in Kolkata for corporate clients and working professionals. Fixed routes, verified drivers, GPS tracking, transparent pricing. Monthly plans available.",
+        title: "Office Pickup & Drop Service in Kolkata | Fiesta",
+        description: "Reliable office pickup and drop service in Kolkata from Fiesta Smart Mobility. Safe, punctual daily commutes for employees and teams.",
         keywords: "Office Pickup and Drop Service in Kolkata"
     },
     "/blog/office-pickup-and-drop-service-in-pune": {
-        title: "Office Pickup and Drop Service in Pune | Fiesta Smart Mobility",
-        description: "Structured office pickup and drop service in Pune for corporate clients. Fixed routes, verified chauffeurs, GPS tracking, monthly packages. Covering Hinjewadi, Kharadi, Baner, Magarpatta and more.",
+        title: "Office Pickup & Drop Service in Pune | Fiesta",
+        description: "Reliable office pickup and drop service in Pune from Fiesta Smart Mobility. Safe, punctual daily commutes for employees and teams.",
         keywords: "Office Pickup and Drop Service in Pune"
     },
+    "/blog/company-transport-policy-for-employee-transport-policies": {
+        title: "Company Transport Policy for Employees | Fiesta",
+        description: "A guide to creating a company transport policy for employees in India: eligibility, safety, female staff provisions and routing, from Fiesta.",
+        keywords: "Company Transport Policy for Employees"
+    },
+    "/blog/corporate-car-lease-vs-buy": {
+        title: "Corporate Car Lease vs Buy for Business | Fiesta",
+        description: "Should your business lease or buy company cars? Compare cost, flexibility and tax, and see when corporate car rental wins, from Fiesta.",
+        keywords: "Corporate Car Lease vs Buy"
+    },
+    "/blog/how-to-choose-corporate-car-rental-companies-in-india": {
+        title: "Corporate Car Rental Companies in India | Fiesta",
+        description: "How to choose corporate car rental companies in India: what to check on fleet, safety, pricing and service, from Fiesta Smart Mobility.",
+        keywords: "Corporate Car Rental Companies in India"
+    },
+    "/blog/choosing-an-employee-transportation-vendor": {
+        title: "How to Choose an Employee Transport Vendor | Fiesta",
+        description: "A checklist for HR and admin teams choosing an employee transportation vendor, covering fleet, safety, SLAs and cost, from Fiesta.",
+        keywords: "Choosing an Employee Transportation Vendor"
+    },
+    "/blog/how-technology-is-transforming-employee": {
+        title: "Technology in Employee Transport Management | Fiesta",
+        description: "How route optimisation, GPS tracking and automation are transforming employee transport management, from Fiesta Smart Mobility.",
+        keywords: "Technology in Employee Transport Management"
+    },
     "/blog/shuttle-services-in-hyderabad": {
-        title: "Shuttle Services in Hyderabad: Gate-to-Gate Corporate Commutes | Fiesta",
-        description: "Gate-to-gate corporate shuttle services in Hyderabad across HITEC City, Gachibowli, & Madhapur. Trained drivers, GPS tracking, zero delays, and centralized billing.",
+        title: "Shuttle Services in Hyderabad for Companies | Fiesta",
+        description: "A guide to corporate shuttle services in Hyderabad: routes, airport transfers and reliable employee commuting, from Fiesta Smart Mobility.",
         keywords: "Shuttle Services in Hyderabad, Corporate Shuttle Service Hyderabad, Office Shuttle Bus HITEC City, Employee Transport Hyderabad"
     },
     "/blog/outstation-cab-booking": {
-        title: "Outstation Cab Booking with Fiesta: Safe, Transparent Intercity Travel",
-        description: "Book reliable outstation cabs across India with Fiesta Smart Mobility. Verified drivers, transparent pricing, 24/7 support, and sedans, SUVs, Innova Crystas.",
+        title: "Outstation Cab Booking: Safe & Transparent | Fiesta",
+        description: "Book outstation cabs with Fiesta Smart Mobility. Safe, transparent and hassle-free intercity travel across India, with fares on request.",
         keywords: "Outstation Cab Booking, Outstation Cabs India, Intercity Taxi Service, Innova Crysta Outstation Cab, Fiesta Outstation Cabs"
     },
     "/blog/monthly-cab-rental": {
-        title: "Monthly Cab Rental: A Complete Guide for India | Fiesta",
-        description: "Monthly cab rental lets you hire a car and driver for a full month at a fixed rate across India. Explore pricing, vehicles, safety, and booking with Fiesta Smart Mobility.",
+        title: "Monthly Cab Rental in India: Complete Guide | Fiesta",
+        description: "A guide to monthly cab rental in India: benefits, pricing, vehicle options and how to book affordable, reliable cabs, from Fiesta.",
         keywords: "Monthly Cab Rental, Monthly Car Rental India, Monthly Taxi Service, Cab Rental with Driver, Fiesta Monthly Cab Rental"
     },
     "/blog/corporate-airport-transfer": {
-        title: "Corporate Airport Transfer Services: Guide for Businesses | Fiesta",
-        description: "Corporate airport transfer services with professional chauffeurs, real-time flight tracking, premium fleet, and centralised billing across India by Fiesta Smart Mobility.",
+        title: "Corporate Airport Transfer Services | Fiesta",
+        description: "Reliable corporate airport transfer services with professional chauffeurs, flight tracking and a premium fleet, from Fiesta Smart Mobility.",
         keywords: "Corporate Airport Transfer, Corporate Airport Transfer Services, Business Airport Pickup, Chauffeur Driven Airport Transfer, Fiesta Airport Cabs"
     },
     "/blog/airport-shuttle-service-hyderabad": {
-        title: "Airport Shuttle Service Hyderabad: RGIA Transfers Guide | Fiesta",
-        description: "Complete guide to airport shuttle service in Hyderabad for RGIA transfers—TGSRTC Pushpak buses, 24/7 airport taxis, Uber/Mega Cabs, fares, and corporate shuttles by Fiesta.",
+        title: "Airport Shuttle Service in Hyderabad | Fiesta",
+        description: "A guide to airport shuttle service in Hyderabad: bus and taxi options, routes, timings and reliable corporate transfers, from Fiesta.",
         keywords: "Airport Shuttle Service Hyderabad, RGIA Airport Shuttle, Pushpak Airport Liner, Hyderabad Airport Taxi, Fiesta Airport Transfers Hyderabad"
     },
     "/blog/corporate-car-rental": {
-        title: "Corporate Car Rental: The Complete Guide for Businesses | Fiesta",
-        description: "Corporate car rental gives businesses a reliable, cost-effective way to manage executive travel, airport transfers, employee transport, and events across India.",
+        title: "Corporate Car Rental: Complete Guide | Fiesta",
+        description: "Reliable corporate car rental with professional chauffeurs, a premium fleet and flexible plans for business travel, from Fiesta Smart Mobility.",
         keywords: "Corporate Car Rental, Business Car Rental India, Executive Chauffeur Service, Corporate Fleet Rental, Fiesta Corporate Car Rental"
     },
     "/airport-transportation-in-pune": {

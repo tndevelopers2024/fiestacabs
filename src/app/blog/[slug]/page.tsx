@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FaCalendarAlt, FaClock, FaShuttleVan, FaPhoneAlt, FaCar, FaStar } from "react-icons/fa";
-import { blogPosts, BlogPost, ContentBlock } from "../../../data/blogPosts";
+import { blogPosts, BlogPost, ContentBlock, getSortedBlogPosts } from "../../../data/blogPosts";
 import Testimonials from "../../../components/common/Testimonials";
 import FAQ from "../../../components/sections/home/FAQ";
 import FAQAccordion from "../../../components/common/FAQAccordion";
@@ -32,7 +32,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (PAGE_METADATA[fullPath]) {
     const data = PAGE_METADATA[fullPath];
     return {
-      title: data.title,
+      title: {
+        absolute: data.title,
+      },
       description: data.description,
       keywords: data.keywords,
       openGraph: {
@@ -119,7 +121,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
   const readingTime = calculateReadingTime(post as BlogPost);
 
-  const latestPosts = blogPosts
+  const latestPosts = getSortedBlogPosts()
     .filter((p: BlogPost) => p.slug !== slug)
     .slice(0, 5);
 

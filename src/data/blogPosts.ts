@@ -5050,3 +5050,17 @@ export const blogPosts: BlogPost[] = [
         ]
     }
 ];
+
+/**
+ * Returns blog posts sorted newest-first by publish date, breaking same-day ties
+ * by preferring posts added later in the list.
+ */
+export const getSortedBlogPosts = (): BlogPost[] =>
+    blogPosts
+        .map((post, index) => ({
+            post,
+            index,
+            time: Date.parse(post.date) || 0,
+        }))
+        .sort((a, b) => (b.time !== a.time ? b.time - a.time : b.index - a.index))
+        .map(({ post }) => post);
