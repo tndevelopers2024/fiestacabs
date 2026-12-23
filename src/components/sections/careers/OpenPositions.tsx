@@ -46,12 +46,7 @@ const jobCategories: JobCategory[] = [
                 experience: "Freshers Also Applicable",
                 requirement: "Male / Female",
                 skills: "Any Degree, Good Communication"
-            }
-        ]
-    },
-    {
-        name: "Fleet Management",
-        jobs: [
+            },
             {
                 title: "Fleet Manager",
                 experience: "10 Years",
