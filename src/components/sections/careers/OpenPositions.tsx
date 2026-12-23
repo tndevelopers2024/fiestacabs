@@ -1,7 +1,22 @@
 import React from 'react';
-import { FaChevronDown } from 'react-icons/fa';
 
-const jobCategories = [
+interface JobItem {
+    title: string;
+    location?: string;
+    experience?: string;
+    experienceClassName?: string;
+    requirement?: string;
+    count?: string;
+    skills?: string;
+    qualifications?: string[];
+}
+
+interface JobCategory {
+    name: string;
+    jobs: JobItem[];
+}
+
+const jobCategories: JobCategory[] = [
     //  {
     //     name: "Finance & Accounts",
     //     jobs: [
@@ -33,6 +48,37 @@ const jobCategories = [
                 skills: "Any Degree, Good Communication"
             }
         ]
+    },
+    {
+        name: "Fleet Management",
+        jobs: [
+            {
+                title: "Fleet Manager",
+                experience: "10 Years",
+                experienceClassName: "bg-red-50 text-[#EC2028] border border-red-100",
+                qualifications: [
+                    "Strong knowledge of vehicle mechanics and technical operations.",
+                    "Driver coordination and management.",
+                    "Knowledge of EV (Electric Vehicle) operations.",
+                    "Knowledge of bus operations and fleet handling.",
+                    "Knowledge of cab operations and fleet management.",
+                    "Ability to manage overall fleet operations and ensure vehicle efficiency."
+                ]
+            },
+            {
+                title: "Fleet Executive Officer",
+                experience: "2–3 Years",
+                experienceClassName: "bg-blue-50 text-blue-700 border border-blue-100",
+                qualifications: [
+                    "Good knowledge of MS Excel.",
+                    "Knowledge of vehicle maintenance processes.",
+                    "Experience in handling Fleet Management Systems (FMS).",
+                    "Ability to coordinate vehicle maintenance activities.",
+                    "Knowledge of fleet records, documentation and reporting.",
+                    "Ability to monitor vehicle operations and coordinate with drivers."
+                ]
+            }
+        ]
     }
 ];
 
@@ -52,8 +98,8 @@ const OpenPositions = () => {
                                 {category.name}
                             </h3>
                             <div className="border-t border-black/20">
-                                {category.jobs.map((job: any, jobIndex) => (
-                                    <div key={jobIndex} className="py-10 flex flex-col md:flex-row justify-between items-start md:items-center border-b border-black/10 hover:bg-black/[0.02] px-2 transition-all">
+                                {category.jobs.map((job, jobIndex) => (
+                                    <div key={jobIndex} className="py-10 flex flex-col md:flex-row justify-between items-start md:items-center md:gap-8 border-b border-black/10 hover:bg-black/[0.02] px-2 transition-all">
                                         <div className="mb-6 md:mb-0 flex-1">
                                             <div className="flex items-center gap-4 mb-2">
                                                 <div className="text-2xl font-bold text-gray-900">
@@ -70,7 +116,7 @@ const OpenPositions = () => {
                                                 {job.experience && (
                                                     <div className="flex flex-col">
                                                         <span className="text-[10px] text-gray-400 font-bold uppercase tracking-tight mb-1">Experience</span>
-                                                        <span className="bg-gray-100 text-gray-700 text-[11px] px-2 py-1 rounded font-bold uppercase tracking-wider">
+                                                        <span className={`${job.experienceClassName || "bg-gray-100 text-gray-700"} text-[11px] px-2.5 py-1 rounded font-bold uppercase tracking-wider`}>
                                                             {job.experience}
                                                         </span>
                                                     </div>
@@ -92,10 +138,31 @@ const OpenPositions = () => {
                                                     </div>
                                                 )}
                                             </div>
+
+                                            {job.qualifications && job.qualifications.length > 0 && (
+                                                <div className="mt-5">
+                                                    <span className="block text-[10px] text-gray-400 font-bold uppercase tracking-tight mb-2">
+                                                        Required Skills &amp; Qualifications
+                                                    </span>
+                                                    <ul className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                                                        {job.qualifications.map((item, qIndex) => (
+                                                            <li
+                                                                key={qIndex}
+                                                                className="flex items-start gap-2 rounded-lg bg-emerald-50/90 border border-emerald-100 px-3.5 py-2 text-[13px] font-medium text-emerald-800"
+                                                            >
+                                                                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-emerald-600 shrink-0" />
+                                                                <span>{item}</span>
+                                                            </li>
+                                                        ))}
+                                                    </ul>
+                                                </div>
+                                            )}
                                         </div>
-                                        <div className="text-gray-700 text-[14px] font-semibold bg-gray-50 px-5 py-2.5 rounded-full border border-black/5 shadow-sm">
-                                            {job.location}
-                                        </div>
+                                        {job.location && (
+                                            <div className="shrink-0 text-gray-700 text-[14px] font-semibold bg-gray-50 px-5 py-2.5 rounded-full border border-black/5 shadow-sm">
+                                                {job.location}
+                                            </div>
+                                        )}
                                     </div>
                                 ))}
                             </div>

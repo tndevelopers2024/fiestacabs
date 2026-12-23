@@ -14,6 +14,8 @@ interface CareerApplicationModalProps {
 const defaultPositions = [
     "Business Development Executive",
     "Executive Operations",
+    "Fleet Manager",
+    "Fleet Executive Officer",
     "Driver",
     "Other Position",
 ];
